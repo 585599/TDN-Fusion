@@ -2,7 +2,7 @@
 
 ## We sincerely appreciate your interest and support. The code and documentation will be further improved after acceptance.
 
-TDN-Fusion is an infrared and visible image fusion method designed for enhanced UAV perception. It employs a Taylor Dynamic Network to integrate complementary thermal information from infrared images and structural details from visible images.
+TDN-Fusion is an infrared and visible image fusion method designed for enhanced UAV perception. 
 
 ## Datasets
 
