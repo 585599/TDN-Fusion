@@ -1,4 +1,4 @@
-# TDN-Fusion: Enhanced Perception for UAV via Infrared and Visible Image Fusion with Taylor Dynamic Network
+# Enhanced Perception for UAV: Infrared and Visible Image Fusion with Taylor Dynamic Network
 
 ## We sincerely appreciate your interest and support. The code and documentation will be further improved after acceptance.
 
