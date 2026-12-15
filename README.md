@@ -26,10 +26,6 @@ Our code is tested under the following environment:
 
 Qualitative fusion results on representative UAV scenes. The compared methods include BayesFusion, FreqGAN, U2Fusion, FusionGAN, IVF-WoReg, SAGE, VSM-WLS, IVIF-Unpair, and NestFuse. The red and yellow boxes highlight representative thermal targets and background details, respectively.
 
-![Qualitative comparison on multiple UAV scenes](assets/results/qualitative-comparison-multi-scene.png)
-
-Qualitative comparison on an aerial road scene. The enlarged regions highlight the preservation of pedestrian targets and road details.
-
 ![Qualitative comparison on an aerial road scene](assets/results/qualitative-comparison-road.png)
 
 Qualitative comparison on another representative UAV scene. The enlarged regions show differences in target saliency and texture preservation.
