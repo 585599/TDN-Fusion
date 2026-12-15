@@ -6,7 +6,7 @@ TDN-Fusion is an infrared and visible image fusion method designed for enhanced 
 
 ## Datasets
 
-Our experiments use the public VTUAV dataset and our private UAV-Campus dataset. VTUAV can be obtained from the following link. UAV-Campus is currently not publicly available.
+Our experiments use the public VTUAV dataset and our private UAV-Campus dataset. VTUAV can be obtained from the following link. 
 
 - VTUAV: [https://pengyuzhang.me/DUT-VTUAV/](https://pengyuzhang.me/DUT-VTUAV/)
 
