@@ -83,4 +83,4 @@ Quantitative evaluation results of different fusion methods in the e-bike scene 
 
 ## Contact Information
 
-- Email: 19939437918@163.com
+- Email: hujingyu@xynu.edu.cn
