@@ -1,4 +1,4 @@
-# Enhanced Perception for UAV: Infrared and Visible Image Fusion with Taylor Dynamic Network
+# Enhanced Perception for UAVs: Infrared and Visible Image Fusion with Taylor Dynamic Network
 
 ## We sincerely appreciate your interest and support. The code and documentation will be further improved after acceptance.
 
@@ -81,6 +81,4 @@ Quantitative evaluation results of different fusion methods in the e-bike scene 
 | **TDN-Fusion** | **99.103 ± 3.275** | **44.678 ± 0.773** | **10.452 ± 0.114** | **7.447 ± 0.021** | <u>0.720 ± 0.029</u> |
 
 
-## Contact Information
 
-- Email: hujingyu@xynu.edu.cn
